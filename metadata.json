@@ -1,0 +1,6 @@
+{
+  "name": "ENGLISH 11 – FINAL EXAM REVIEW",
+  "description": "Nền tảng ôn tập cuối học kỳ 1 môn Tiếng Anh lớp 11 (Unit 1–5): Từ vựng, Ngữ pháp, Flashcards, Luyện tập trắc nghiệm, Thi thử và Theo dõi tiến độ.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
